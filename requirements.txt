@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+numpy
+trafilatura
+sentence-transformers
+# optional, only for: python -m au crawl --render-thin
+# playwright
+# for tests
+pytest
+httpx
