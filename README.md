@@ -1,3 +1,9 @@
+---
+title: AU Assistant
+sdk: docker
+app_port: 7860
+---
+
 # AU Assistant (AU Bank AI Discovery Challenge)
 
 Chat assistant that answers only from AU Bank's website, in English, Hindi and Hinglish, shows its sources, and checks every number against them. EMI comparisons are computed by code, not by the model.
