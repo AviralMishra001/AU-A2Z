@@ -1,12 +1,5 @@
 
----
-title: AU Assistant
-emoji: 🏦
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
----
+Not Able to Deploy it as Free tier ones are not able to deploy and wants an AWS subscription to deploy
 
 
 # AU Assistant (AU Bank AI Discovery Challenge)
