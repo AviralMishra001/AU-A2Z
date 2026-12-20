@@ -1,5 +1,14 @@
 ---
 title: AU Assistant
+sdk: gradio
+app_file: app.py
+preload_from_hub:
+- intfloat/multilingual-e5-small
+- cross-encoder/ms-marco-MiniLM-L-6-v2
+---
+
+---
+title: AU Assistant
 sdk: docker
 app_port: 7860
 ---
