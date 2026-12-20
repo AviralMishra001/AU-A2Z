@@ -11,4 +11,4 @@ COPY . .
 RUN useradd -m -u 1000 user && chown -R user /app
 USER user
 EXPOSE 7860
-CMD ["uvicorn", "au.api:app", "--host", "0.0.0.0", "--port", "7860"]
+CMD ["sh", "-c", "uvicorn au.api:app --host 0.0.0.0 --port ${PORT:-7860}"]
